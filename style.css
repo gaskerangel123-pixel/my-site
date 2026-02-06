@@ -1,0 +1,228 @@
+
+    
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #66baea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+
+  header {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 0.6rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .container {
+  padding: 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #6c6cff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+nav {
+  margin-top: 6px;
+}
+
+nav a {
+  font-size: 15px;
+  margin: 0 10px;
+  text-decoration: none;
+  color: #6c6cff;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    h1 {
+      text-align: center;
+      color: #667eea;
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      font-size: 1.1rem;
+    }
+
+    main {
+      padding: 3rem 0;
+    }
+
+    .section {
+      background: white;
+      border-radius: 15px;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-5px);
+    }
+
+    h2 {
+      color: #764ba2;
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      border-left: 5px solid #667eea;
+      padding-left: 1rem;
+    }
+
+    h3 {
+      color: #667eea;
+      margin: 1.5rem 0 1rem;
+      font-size: 1.5rem;
+    }
+
+    .software-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .software-card {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: all 0.3s ease;
+      border: 2px solid transparent;
+    }
+
+    .software-card:hover {
+      border-color: #667eea;
+      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    }
+
+    .software-card h4 {
+      color: #764ba2;
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+    }
+
+    .feature-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .feature-list li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .feature-list li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #667eea;
+      font-weight: bold;
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .tip-card {
+      background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+      border-radius: 10px;
+      padding: 1.5rem;
+      border-left: 4px solid #ff8a65;
+    }
+
+    .tip-card h4 {
+      color: #d84315;
+      margin-bottom: 0.8rem;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.5rem;
+      overflow-x: auto;
+      display: block;
+    }
+
+    .comparison-table thead {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 1rem;
+      text-align: left;
+      border: 1px solid #ddd;
+    }
+
+    .comparison-table tbody tr:nth-child(even) {
+      background: #f8f9fa;
+    }
+
+    .comparison-table tbody tr:hover {
+      background: #e3f2fd;
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+      border-left: 5px solid #667eea;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .section {
+        padding: 1.5rem;
+      }
+
+      .software-grid,
+      .tips-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    ul {
+    list-style-position: inside; /* текст рядом с точкой */
+    padding-left: 20px;          /* отступ слева от края страницы */
+    text-align: left;            /* текст слева */
+}
+
+li {
+    margin-bottom: 10px;         /* расстояние между пунктами */
+}
+
+    
